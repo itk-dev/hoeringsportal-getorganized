@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c8ca0713f2016ce5040572b656ce846e",
+    "content-hash": "e45edcb8d6c6e5c3f5d468cdeee98ff6",
     "packages": [
         {
             "name": "behat/transliterator",
@@ -2218,16 +2218,16 @@
         },
         {
             "name": "itk-dev/getorganized-api-client-php",
-            "version": "dev-feature/symfony-7",
+            "version": "1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/itk-dev/getorganized-api-client-php.git",
-                "reference": "874ea0ace86cd30b1e675cb2a6c1eccc33f875ea"
+                "reference": "5e4abd2f90c2658dfe9493fd39c0b794ed23475e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/itk-dev/getorganized-api-client-php/zipball/874ea0ace86cd30b1e675cb2a6c1eccc33f875ea",
-                "reference": "874ea0ace86cd30b1e675cb2a6c1eccc33f875ea",
+                "url": "https://api.github.com/repos/itk-dev/getorganized-api-client-php/zipball/5e4abd2f90c2658dfe9493fd39c0b794ed23475e",
+                "reference": "5e4abd2f90c2658dfe9493fd39c0b794ed23475e",
                 "shasum": ""
             },
             "require": {
@@ -2267,9 +2267,10 @@
             "description": "PHP client for GetOrganized API",
             "support": {
                 "issues": "https://github.com/itk-dev/getorganized-api-client-php/issues",
-                "source": "https://github.com/itk-dev/getorganized-api-client-php/tree/feature/symfony-7"
+                "source": "https://github.com/itk-dev/getorganized-api-client-php/tree/1.3.0"
             },
-            "time": "2025-01-13T08:20:47+00:00"
+            "time": "2026-10-06T13:27:50+00:00",
+            "published-time": "2026-10-06T13:29:32+00:00"
         },
         {
             "name": "kapersoft/sharefile-api",
@@ -11558,7 +11559,6 @@
     "minimum-stability": "stable",
     "stability-flags": {
         "deskpro/deskpro-api-client-php": 20,
-        "itk-dev/getorganized-api-client-php": 20,
         "kapersoft/sharefile-api": 20
     },
     "prefer-stable": true,
@@ -11569,5 +11569,5 @@
         "ext-iconv": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.11.0"
 }
