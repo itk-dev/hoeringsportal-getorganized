@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "16395ef5946cc41900b9a50feefd4d9b",
+    "content-hash": "8d241cf7b27267f00d1901bd80c20703",
     "packages": [
         {
             "name": "composer/pcre",
@@ -2068,7 +2068,7 @@
             "version": "dev-deltag.aarhus.dk",
             "source": {
                 "type": "git",
-                "url": "https://github.com/rimi-itk/sharefile-api",
+                "url": "https://github.com/itk-dev/sharefile-api",
                 "reference": "a6055154f84c81f3058aaa19fd7e08006eb2f63e"
             },
             "require": {
