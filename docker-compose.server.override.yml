@@ -2,7 +2,7 @@ services:
   phpfpm:
     environment:
       - PHP_MAX_EXECUTION_TIME=300
-      - PHP_MEMORY_LIMIT=1024M
+      - PHP_MEMORY_LIMIT=8192M
 
     # We need to open a lot of files when combining PDFs …
     ulimits:
