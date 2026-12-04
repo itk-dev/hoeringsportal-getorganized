@@ -61,10 +61,6 @@
         <source>action.search</source>
         <target>Søg</target>
       </trans-unit>
-      <trans-unit id="Cd4XVNn" resname="action.delete">
-        <source>action.delete</source>
-        <target>Slet</target>
-      </trans-unit>
       <trans-unit id="wPEuKmL" resname="action.cancel">
         <source>action.cancel</source>
         <target>Afbryd</target>
@@ -85,6 +81,10 @@
         <source>action.close</source>
         <target>Luk</target>
       </trans-unit>
+      <trans-unit id="sWw5MDD" resname="action.toggle_dropdown">
+        <source>action.toggle_dropdown</source>
+        <target>Skift rullemenu</target>
+      </trans-unit>
       <trans-unit id="IvOrJqD" resname="batch_action_modal.title">
         <source>batch_action_modal.title</source>
         <target>Du vil anvende "%action_name%" handlingen på %num_items% element(er).</target>
@@ -97,13 +97,13 @@
         <source>batch_action_modal.action</source>
         <target>Udfør handling</target>
       </trans-unit>
-      <trans-unit id=".DbNkeY" resname="delete_modal.title">
-        <source>delete_modal.title</source>
-        <target>Er du sikker på du vil slette dette element?</target>
+      <trans-unit id="4fQr56W" resname="action_confirmation_modal.title">
+        <source>action_confirmation_modal.title</source>
+        <target>Er du sikker på, at du vil %action_name%?</target>
       </trans-unit>
-      <trans-unit id="O8SUipq" resname="delete_modal.content">
-        <source>delete_modal.content</source>
-        <target>Denne operation kan ikke fortrydes.</target>
+      <trans-unit id="aq8bq8Z" resname="action_confirmation_modal.action">
+        <source>action_confirmation_modal.action</source>
+        <target>Bekræft</target>
       </trans-unit>
       <trans-unit id="VH1tHkH" resname="filter.title">
         <source>filter.title</source>

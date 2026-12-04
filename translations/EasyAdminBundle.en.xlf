@@ -61,10 +61,6 @@
         <source>action.search</source>
         <target>Search</target>
       </trans-unit>
-      <trans-unit id="Cd4XVNn" resname="action.delete">
-        <source>action.delete</source>
-        <target>Delete</target>
-      </trans-unit>
       <trans-unit id="wPEuKmL" resname="action.cancel">
         <source>action.cancel</source>
         <target>Cancel</target>
@@ -85,6 +81,10 @@
         <source>action.close</source>
         <target>Close</target>
       </trans-unit>
+      <trans-unit id="sWw5MDD" resname="action.toggle_dropdown">
+        <source>action.toggle_dropdown</source>
+        <target>Toggle dropdown</target>
+      </trans-unit>
       <trans-unit id="IvOrJqD" resname="batch_action_modal.title">
         <source>batch_action_modal.title</source>
         <target>You are going to apply the "%action_name%" action to %num_items% item(s).</target>
@@ -97,13 +97,13 @@
         <source>batch_action_modal.action</source>
         <target>Proceed</target>
       </trans-unit>
-      <trans-unit id=".DbNkeY" resname="delete_modal.title">
-        <source>delete_modal.title</source>
-        <target>Do you really want to delete this item?</target>
+      <trans-unit id="4fQr56W" resname="action_confirmation_modal.title">
+        <source>action_confirmation_modal.title</source>
+        <target>Are you sure you want to %action_name%?</target>
       </trans-unit>
-      <trans-unit id="O8SUipq" resname="delete_modal.content">
-        <source>delete_modal.content</source>
-        <target>There is no undo for this operation.</target>
+      <trans-unit id="aq8bq8Z" resname="action_confirmation_modal.action">
+        <source>action_confirmation_modal.action</source>
+        <target>Confirm</target>
       </trans-unit>
       <trans-unit id="VH1tHkH" resname="filter.title">
         <source>filter.title</source>

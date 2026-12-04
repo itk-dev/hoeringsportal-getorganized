@@ -172,3 +172,5 @@ tasks:
   translations-update:
     cmds:
       - task composer -- translations-update
+      # https://github.com/EasyCorp/EasyAdminBundle/issues/7722
+      - rm translations/_undefined+intl-icu.*.xlf
