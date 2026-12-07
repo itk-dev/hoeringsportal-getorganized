@@ -1,10 +1,6 @@
 services:
   phpfpm:
-    # https://docs.docker.com/reference/compose-file/services/#user
-    # https://docs.docker.com/compose/how-tos/environment-variables/variable-interpolation/#interpolation-syntax
-    # (used in .github/workflows/pr.yaml to run service as root)
-    user: ${COMPOSE_USER:-deploy}
-
+    image: itkdev/php8.4-fpm:latest
     environment:
       - PHP_MAX_EXECUTION_TIME=300
       - PHP_MEMORY_LIMIT=1024M

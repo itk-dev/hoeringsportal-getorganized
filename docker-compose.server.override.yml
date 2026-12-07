@@ -1,5 +1,6 @@
 services:
   phpfpm:
+    image: itkdev/php8.4-fpm:alpine
     environment:
       - PHP_MAX_EXECUTION_TIME=300
       - PHP_MEMORY_LIMIT=8192M
