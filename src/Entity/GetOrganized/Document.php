@@ -133,7 +133,7 @@ class Document
             $base = log($size, 1024);
             $suffixes = ['', 'K', 'M', 'G', 'T'];
 
-            return trim(round(1024 ** ($base - floor($base)), $precision).' '.$suffixes[floor($base)]);
+            return trim(round(1024 ** ($base - floor($base)), $precision).' '.$suffixes[(int) floor($base)]);
         };
 
         return sprintf(

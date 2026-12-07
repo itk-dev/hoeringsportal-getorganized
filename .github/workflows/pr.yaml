@@ -75,6 +75,19 @@ jobs:
         run: |
           docker compose exec phpfpm php bin/console asset-map:compile
 
+  code-analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Create docker network
+        run: |
+          docker network create frontend
+
+      - run: |
+          docker compose run --rm phpfpm composer install
+          docker compose run --rm phpfpm vendor/bin/phpstan
+
   translations:
     runs-on: ubuntu-latest
     strategy:

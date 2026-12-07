@@ -3,7 +3,7 @@
 namespace App\Controller\Admin;
 
 use App\Entity\ExceptionLogEntry;
-use Doctrine\Common\Collections\Criteria;
+use Doctrine\Common\Collections\Order;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Actions;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
@@ -12,6 +12,9 @@ use EasyCorp\Bundle\EasyAdminBundle\Field\DateField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextareaField;
 use Symfony\Component\Translation\TranslatableMessage;
 
+/**
+ * @extends AbstractCrudController<ExceptionLogEntry>
+ */
 class ExceptionLogEntryCrudController extends AbstractCrudController
 {
     public static function getEntityFqcn(): string
@@ -25,7 +28,7 @@ class ExceptionLogEntryCrudController extends AbstractCrudController
         return parent::configureCrud($crud)
             ->setEntityLabelInSingular(new TranslatableMessage('Error log entry'))
             ->setEntityLabelInPlural(new TranslatableMessage('Error log entries'))
-            ->setDefaultSort(['createdAt' => Criteria::DESC])
+            ->setDefaultSort(['createdAt' => Order::Descending->value])
         ;
     }
 
