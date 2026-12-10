@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.0] - 2026-12-10
+
 * [PR-23](https://github.com/itk-dev/hoeringsportal-getorganized/pull/23)
   Updated ShareFile API client
 * [PR-22](https://github.com/itk-dev/hoeringsportal-getorganized/pull/22)
@@ -50,7 +52,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.9.0] - 2024-01-09
 
-[Unreleased]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.2.1...HEAD
+[Unreleased]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.3.0...HEAD
+[1.3.0]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.2.1...1.3.0
 [1.2.1]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.2.0...1.2.1
 [1.2.0]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.1.3...1.2.0
 [1.1.3]: https://github.com/itk-dev/hoeringsportal-getorganized/compare/1.1.2...1.1.3
