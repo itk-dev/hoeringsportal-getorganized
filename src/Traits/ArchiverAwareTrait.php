@@ -12,11 +12,7 @@ trait ArchiverAwareTrait
     {
         $this->archiver = $archiver;
 
-        $archiverType = static::$archiverType ?? null;
-        if (null === $archiverType) {
-            throw new \RuntimeException(sprintf('Archiver type not set in %s', static::class));
-        }
-
+        $archiverType = static::$archiverType;
         if ($archiver->getType() !== $archiverType) {
             throw new \RuntimeException(sprintf('Cannot handle archiver with type %s; %s expected', $archiver->getType(), $archiverType));
         }

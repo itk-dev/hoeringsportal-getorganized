@@ -48,9 +48,6 @@ abstract class ArchiverCommand extends Command
         $this->output = $output;
 
         $archiverId = $input->getArgument('archiver');
-        if (empty($this->archiverRepository)) {
-            throw new RuntimeException('Archiver repository not set in '.static::class);
-        }
 
         $this->archiver = $this->archiverRepository->findOneByNameOrId($archiverId);
         if (null === $this->archiver) {

@@ -5,7 +5,7 @@ namespace App\Controller\Admin\GetOrganized;
 use App\Admin\Field\JsonField;
 use App\Controller\Admin\AbstractCrudController;
 use App\Entity\GetOrganized\Document;
-use Doctrine\Common\Collections\Criteria;
+use Doctrine\Common\Collections\Order;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Action;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Actions;
 use EasyCorp\Bundle\EasyAdminBundle\Config\Crud;
@@ -14,6 +14,9 @@ use EasyCorp\Bundle\EasyAdminBundle\Field\DateField;
 use EasyCorp\Bundle\EasyAdminBundle\Field\TextField;
 use Symfony\Component\Translation\TranslatableMessage;
 
+/**
+ * @extends AbstractCrudController<Document>
+ */
 class DocumentCrudController extends AbstractCrudController
 {
     public static function getEntityFqcn(): string
@@ -27,7 +30,7 @@ class DocumentCrudController extends AbstractCrudController
         return parent::configureCrud($crud)
             ->setEntityLabelInSingular(new TranslatableMessage('Document'))
             ->setEntityLabelInPlural(new TranslatableMessage('Documents'))
-            ->setDefaultSort(['updatedAt' => Criteria::DESC])
+            ->setDefaultSort(['updatedAt' => Order::Descending->value])
         ;
     }
 

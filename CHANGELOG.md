@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+* [PR-23](https://github.com/itk-dev/hoeringsportal-getorganized/pull/23)
+  Updated ShareFile API client
+* [PR-22](https://github.com/itk-dev/hoeringsportal-getorganized/pull/22)
+  * Security update
+  * Minor changes and cleanups
+
 ## [1.2.1] - 2026-10-27
 
 * [PR-21](https://github.com/itk-dev/hoeringsportal-getorganized/pull/21)
