@@ -6,7 +6,7 @@ use Kapersoft\ShareFile\Client;
 
 class ShareFileClient extends Client
 {
-    protected function get(string $endpoint)
+    protected function get(string $endpoint): mixed
     {
         $sessionKey = __METHOD__.':'.$endpoint;
 
